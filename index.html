@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Rage Games — Skyguard : Defend the Sky</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 1.5rem;
+    }
+    .container {
+      max-width: 560px;
+      width: 100%;
+      background: var(--card);
+      border-radius: 16px;
+      padding: 2.25rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      text-align: center;
+    }
+    h1 { font-size: 1.75rem; margin-bottom: 0.35rem; }
+    .subtitle { color: var(--accent); font-weight: 600; margin-bottom: 1.5rem; }
+    p { color: var(--muted); line-height: 1.6; margin-bottom: 1.5rem; font-size: 0.95rem; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      margin-bottom: 2rem;
+    }
+    .btn:hover { opacity: 0.9; }
+    footer {
+      border-top: 1px solid #334155;
+      padding-top: 1.25rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Red Rage Games</h1>
+    <div class="subtitle">Skyguard : Defend the Sky</div>
+    <p>
+      Welcome to the official developer page for <strong>Skyguard : Defend the Sky</strong>, 
+      an arcade casual shooter available on Android.
+    </p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.RedRageGames.Skyguard" target="_blank" rel="noopener">
+      View on Google Play
+    </a>
+    <footer>
+      <p style="margin-bottom: 0.5rem;">
+        Support &amp; Inquiries: 
+        <a href="mailto:redragegames.support@gmail.com">redragegames.support@gmail.com</a>
+      </p>
+      <p style="margin-bottom: 0;">&copy; 2026 Red Rage Games. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
